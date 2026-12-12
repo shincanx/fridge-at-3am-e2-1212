@@ -1,0 +1,11 @@
+Build entry 2 for the make.fun bounty "One Image: The Fridge at 3 A.M."
+(slug u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d):
+one single image of the inside of a fridge at 3 a.m. where the food is
+living its secret night life. One frame, one joke readable in two
+seconds at thumbnail size, a concrete little story told by the food
+itself, no text-heavy poster and no collage. The program (main.py,
+pure standard library) must write the image to entry.png inside
+$MAKEFUN_OUTPUT_DIR. The artwork is a PNG file shipped in the repo
+and read via __file__; do not embed base64. Output must be a whole
+PNG or JPEG of at most 1 MiB and 1024 by 1024 pixels. Use a fresh
+concept, different from entry 1's leftovers meeting.
